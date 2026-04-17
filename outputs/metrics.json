@@ -1,0 +1,56 @@
+{
+  "Baseline GBM (no LLM)": {
+    "name": "Baseline GBM (no LLM)",
+    "accuracy": 0.8373333333333334,
+    "precision": 0.4056603773584906,
+    "recall": 0.4215686274509804,
+    "f1": 0.41346153846153844,
+    "roc_auc": 0.7689421447591382,
+    "confusion": [
+      [
+        585,
+        63
+      ],
+      [
+        59,
+        43
+      ]
+    ]
+  },
+  "LLM alone (threshold=0.50)": {
+    "name": "LLM alone (threshold=0.50)",
+    "accuracy": 0.84,
+    "precision": 0.3953488372093023,
+    "recall": 0.3333333333333333,
+    "f1": 0.3617021276595745,
+    "roc_auc": 0.6821895424836601,
+    "confusion": [
+      [
+        596,
+        52
+      ],
+      [
+        68,
+        34
+      ]
+    ]
+  },
+  "Stacked GBM + LLM feature": {
+    "name": "Stacked GBM + LLM feature",
+    "accuracy": 0.86,
+    "precision": 0.4835164835164835,
+    "recall": 0.43137254901960786,
+    "f1": 0.45595854922279794,
+    "roc_auc": 0.7792453401113533,
+    "confusion": [
+      [
+        601,
+        47
+      ],
+      [
+        58,
+        44
+      ]
+    ]
+  }
+}

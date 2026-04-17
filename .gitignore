@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.log
+
+# Raw BRFSS 2023 data (~1.2 GB uncompressed, ~93 MB zipped) — download via README
+data/brfss2023/
+data/brfss2023.zip
+*.XPT
+
+# HuggingFace model cache
+~/.cache/huggingface/
