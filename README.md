@@ -2,6 +2,8 @@
 
 An end-to-end machine-learning pipeline that predicts **Frequent Mental Distress (FMD)** — 14 or more poor mental-health days in the past 30 days — from the **CDC Behavioral Risk Factor Surveillance System (BRFSS) 2023** public-use survey. A local HuggingFace zero-shot LLM reads each respondent's survey as natural-language prose and outputs a distress probability, which is then stacked as an extra input to a gradient-boosted classifier.
 
+[DASHBOARD](https://brfss-ensemble-survey-model.streamlit.app/)
+
 ## Business problem
 
 A U.S. employer-benefits provider offers an **Employee Assistance Program (EAP)** with free confidential counseling, stress coaching, and referrals. Fewer than 10% of eligible employees ever use it, and most sign up long after symptoms have escalated. The company wants to identify employees most likely to benefit from EAP services so it can send **opt-in outreach** ("we noticed many people with a similar benefits profile find our stress-management coach helpful — here's a link") instead of generic emails nobody opens.
