@@ -183,7 +183,7 @@ flag_b, flag_s = fp_b + tp_b, fp_s + tp_s
 d_prec, d_f1, d_auc = s["precision"] - b["precision"], s["f1"] - b["f1"], s["roc_auc"] - b["roc_auc"]
 
 # ---------------------------------------------------------------- header
-md('<div class="eyebrow">Health analytics · KPI report · Oklahoma State University coursework</div>')
+md('<div class="eyebrow">Health analytics · KPI report · CDC BRFSS 2023</div>')
 st.title("Predicting Frequent Mental Distress")
 md(
     f'<p class="lede">An employee-benefits provider wants to offer its Employee Assistance Program (EAP) to the people '
