@@ -4,6 +4,8 @@ An end-to-end machine-learning pipeline that predicts **Frequent Mental Distress
 
 [DASHBOARD](https://brfss-ensemble-survey-model.streamlit.app/)
 
+**Outreach plan:** [docs/outreach-plan.md](docs/outreach-plan.md): stakeholders, outreach rules, what the model saves, and a pilot design.
+
 ## Business problem
 
 A U.S. employer-benefits provider offers an **Employee Assistance Program (EAP)** with free confidential counseling, stress coaching, and referrals. Fewer than 10% of eligible employees ever use it, and most sign up long after symptoms have escalated. The company wants to identify employees most likely to benefit from EAP services so it can send **opt-in outreach** ("we noticed many people with a similar benefits profile find our stress-management coach helpful — here's a link") instead of generic emails nobody opens.
